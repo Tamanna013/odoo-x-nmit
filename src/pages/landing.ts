@@ -7,6 +7,7 @@ interface Product {
 }
 
 interface CartItem extends Product {
+    category: string; // Ensure category is explicitly defined as string
     quantity: number;
 }
 

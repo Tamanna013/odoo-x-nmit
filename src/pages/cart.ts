@@ -5,7 +5,7 @@ interface CartItem {
     price: number;
     quantity: number;
     image?: string;
-    category?: string;
+    category: string;
 }
 
 class CartPage {
