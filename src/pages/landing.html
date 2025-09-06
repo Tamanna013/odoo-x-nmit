@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+    <link rel="stylesheet" href="landing.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo" id="logo">Logo</div>
+                
+                <div class="search-container">
+                    <input type="text" class="search-box" id="searchBox" placeholder="Search">
+                    <div class="search-filters">
+                        <button class="filter-btn" data-filter="brand">Brand</button>
+                        <button class="filter-btn" data-filter="price">Price</button>
+                        <button class="filter-btn" data-filter="category">Category</button>
+                    </div>
+                </div>
+                
+                <div class="user-actions">
+                    <div class="cart-icon" id="cartIcon">
+                        🛒
+                        <span class="cart-count" id="cartCount">0</span>
+                    </div>
+                    <div class="user-menu" id="userMenu"></div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <div class="content-with-sidebar">
+                <div class="main-area">
+                    <section class="banner-section">
+                        <div class="banner-image">Banner Image</div>
+                        <div class="category-tabs">
+                            <button class="category-tab active" data-category="a">A Categories</button>
+                            <button class="category-tab" data-category="b">B Categories</button>
+                            <button class="category-tab" data-category="c">C Categories</button>
+                        </div>
+                    </section>
+
+                    <section class="product-grid" id="productGrid">
+                        <!-- Products will be dynamically loaded -->
+                    </section>
+                </div>
+
+                <aside class="sidebar">
+                    <h3>Cart</h3>
+                    <button class="add-product-btn" id="addProductBtn">Add a new Product</button>
+                    <ul class="product-list" id="cartList">
+                        <!-- Cart items will be dynamically loaded -->
+                    </ul>
+                    <div class="cart-total" id="cartTotal">Total: $0.00</div>
+                    <button class="checkout-btn" id="checkoutBtn">Checkout</button>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <script type="module" src="landing.js"></script>
+</body>
+</html>
